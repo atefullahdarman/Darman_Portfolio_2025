@@ -1,0 +1,50 @@
+:root {
+  --text: #fbfaf5;
+  --muted: #d3dedc;
+  --blue: #bbf3dd;
+  --violet: #e9e2d4;
+  --line: rgba(220,240,235,.26);
+  --glass: linear-gradient(124deg,rgba(119,149,149,.33),rgba(20,41,48,.66) 66%,rgba(80,108,116,.45));
+  --rim: inset 0 1px 0 rgba(255,255,255,.27),0 16px 44px rgba(3,15,19,.22);
+}
+body {background:#182d32;font-family:Inter,Arial,sans-serif;isolation:isolate}
+body::before {background:linear-gradient(180deg,rgba(9,27,34,.43),rgba(7,22,29,.70)),url('assets/alpine.jpg') center 52%/cover no-repeat}
+body::after,.hero-copy::before,.hero-visual::before {display:none}
+.navbar,.hero,.surface,.cert-card,.project-card,.contact-shell,.profile-frame {
+  background:var(--glass);border:1px solid var(--line);box-shadow:var(--rim);
+  backdrop-filter:blur(17px) saturate(105%);-webkit-backdrop-filter:blur(17px) saturate(105%);
+}
+.navbar {width:min(1160px,calc(100% - 44px));margin:20px auto 0;top:10px;border-radius:18px;background-color:rgba(13,32,39,.57)}
+.nav-inner {width:calc(100% - 36px);min-height:62px}
+.brand-mark {font:italic bold 25px Georgia,serif;letter-spacing:-3px;background:#d3ebdf;border-radius:11px;color:#1b3835;box-shadow:none}
+.brand-name,.nav-links a,.gradient-text {color:#f2f6ee;background:none}
+.nav-links a:hover {color:#b6f6dc}
+.hero {margin-top:clamp(42px,7vw,90px);padding:clamp(28px,4.8vw,70px);gap:clamp(24px,5vw,74px);border-radius:26px;grid-template-columns:minmax(0,1.1fr) minmax(0,.85fr);background:linear-gradient(112deg,rgba(18,44,47,.79),rgba(35,57,64,.55) 50%,rgba(156,170,166,.19));backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px)}
+.eyebrow {padding:0;background:none;border:0;color:#d3f2e3;font-size:10px;letter-spacing:.22em}
+.hero h1 {font:normal clamp(56px,6.9vw,98px)/.9 Georgia,serif;letter-spacing:-.065em;margin:24px 0}
+.hero h1 span {font-style:italic;color:#c8eddf}
+.hero-subtitle {color:#ecf0ea;font-size:15px}
+.hero-description {max-width:430px;color:#d6e1dd;line-height:1.65}
+.hero-visual {min-height:0}
+.profile-frame {width:min(100%,345px);padding:9px;aspect-ratio:auto;border-radius:16px;background:linear-gradient(140deg,rgba(248,255,248,.28),rgba(19,38,41,.64))}
+.profile-inner {padding:0;border-radius:8px;height:auto;aspect-ratio:1}
+.profile-inner img {border:0;border-radius:inherit;object-position:50% 38%}
+.portrait-caption {display:flex;align-items:center;justify-content:space-between;gap:8px;padding:13px 5px 4px;color:#fff;font-size:12px;font-weight:600}
+.portrait-caption i {margin-right:5px;color:#c1efda}
+.btn-primary,.filter-pill.active {background:#c9ebda;color:#142e2c;box-shadow:none}
+.btn-secondary,.filter-pill,.social-link {background:rgba(30,51,54,.55);border-color:var(--line);color:white}
+.section-header {text-align:left;max-width:none}
+.section-title,.cert-title {font-family:Georgia,serif;font-weight:normal;letter-spacing:-.045em}
+.section-header .title-rule {margin-left:0}
+.title-rule {height:2px;background:#c5e4d5}
+.section-muted,.certificates-section {background:transparent}
+.about-copy,.info-row p,.project-desc,.cert-body p {color:#dee8e4}
+.cert-card::before {background:linear-gradient(90deg,transparent,#ddf2e7,transparent)}
+@media(max-width:760px){
+  .navbar {width:calc(100% - 28px);margin-top:10px}
+  .hero {grid-template-columns:1fr;margin-top:26px;padding:26px 20px;gap:24px}
+  .profile-frame {width:min(100%,240px)}
+  .hero h1 {font-size:clamp(52px,10vw,72px);margin:15px 0}
+  .portrait-caption {font-size:11px}
+  .hero-actions {margin-top:20px}
+}
